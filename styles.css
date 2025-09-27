@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: rgb(232, 214, 248);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(4, auto); 
+  gap: 15px;
+  width: 80%;
+  max-width: 1000px;
+}
+
+.grid-container img {
+  width: 100%; 
+  height: auto;
+  max-width: 150px; 
+  border-radius: 8px;
+  object-fit: cover;
+  transition: transform 0.20s ease-out;
+}
+
+.grid-container img:hover {
+  transform: scale(1.05);
+}
